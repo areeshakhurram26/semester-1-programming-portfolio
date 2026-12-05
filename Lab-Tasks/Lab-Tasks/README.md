@@ -1,2 +1,1 @@
-This folder contains my programming
-lab tasks.
+This folder contains my programming lab tasks.
